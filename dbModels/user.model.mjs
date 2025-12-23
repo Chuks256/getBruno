@@ -78,6 +78,12 @@ const userSchema = new mongoose.Schema(
       type: String,
       unique: true,
     },
+
+    // role ;
+    isAdmin: {
+      type: Boolean,
+      default: false,
+    },
   },
   {
     timestamps: true,
